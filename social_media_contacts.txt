@@ -1,0 +1,43 @@
+TITLE: Social Media Grievance Officer Contacts and Reporting Links (India)
+PURPOSE: Use this information to guide users who need to report content (fake profiles, harassment, leaked photos) directly to social media platforms.
+
+---
+PLATFORM: Instagram (Meta)
+DIRECT REPORT LINK: https://help.instagram.com/contact/636276399721841
+GRIEVANCE OFFICER EMAIL: service_process_instagram@fb.com
+INSTRUCTIONS:
+1. Go to the Scammers profile or post you want to report.
+2. Click the three dots (...) in the top right.
+3. Select "Report" > "It's pretending to be someone else" or "Inappropriate Content".
+4. If the issue is not resolved within 24 hours, email the Grievance Officer with the Complaint Ticket Number.
+
+---
+PLATFORM: WhatsApp
+GRIEVANCE OFFICER EMAIL: grievance_officer_wa@support.whatsapp.com
+POSTAL ADDRESS: WhatsApp, LLC 1601 Willow Road Menlo Park, California 94025
+INSTRUCTIONS:
+1. Open the chat with the offender.
+2. Tap the contact name > Scroll down > Report Contact.
+3. For immediate safety threats, contact local police (1930) first.
+
+---
+PLATFORM: X (formerly Twitter)
+DIRECT REPORT LINK: https://help.twitter.com/forms/signin
+GRIEVANCE OFFICER EMAIL: grievance-officer-in@twitter.com
+INSTRUCTIONS:
+1. Navigate to the tweet or profile.
+2. Select "Report Tweet" from the menu.
+3. Choose "It's abusive or harmful" or "It includes private information".
+
+---
+PLATFORM: YouTube (Google)
+CONTENT REMOVAL FORM: https://support.google.com/youtube/answer/2802027
+GRIEVANCE MECHANISM: https://support.google.com/transparencyreport/answer/13014168
+INSTRUCTIONS:
+1. Click the "Report" button (flag icon) below the video player.
+2. Select "Infringes my rights" > "Privacy issue" for leaked personal videos.
+
+---
+PLATFORM: Facebook (Meta)
+DIRECT REPORT LINK: https://www.facebook.com/help/contact/274459462613911
+GRIEVANCE OFFICER EMAIL: service_process_fb@fb.com
